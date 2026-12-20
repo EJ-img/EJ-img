@@ -1,42 +1,51 @@
 ## Hi there 👋
-I'm Elishia Joy Jennings
+I'm ELISHIA JENNINGS
 
-In May 2026, I earned a B.S. in Computer Science with a minor in Dance from the College of Charleston. I'm interested in information technology, systems administration, data science, 
-data engineering, and software engineering. 
+Junior Data Engineer with experience building and maintaining Python-based data pipelines, writing SQL for operational analytics, and orchestrating
+Microsoft Fabric dataflows and pipelines. Experienced collaborating with data, BI, and AI teams to improve data reliability, usability, and operational
+documentation.
 
 # Education 🎓
-- College of Charleston | Charleston, SC	| Aug 2022 - May 2026
+- College of Charleston | Charleston, SC	|  May 2026
 
 - B.S.  Computer Science | Minor in Dance	
 
 - GPA: 3.56 | cum laude
 
-- Relevant Courses: Computer Programming, Discrete Structures, Data Structures & Algorithms, Network Security, Digital Logic & Computer Organization, Software Engineering, and Advanced Algorithms
+- Relevant Courses: Computer Software Engineering, Database Concepts, Network Security, Advanced Algorithms, Data Structures & Algorithms, Discrete Structures, and Computer Organization
 
 ## Relevant Experience 👩🏾‍💻
+🩵 Junior Data Engineer | May 2026 - Present
+
+Maxwood Furniture  | Charleston, SC
+
+- Orchestrate Microsoft Fabric dataflows and pipelines, integrating external APIs to support end-to-end data movement and business use.
+- Implemented standardized error reporting to improve pipeline visibility, reduce troubleshooting time, and help minimize downtime and failures.
+- Manage Azure capacity and resource allocation; structure and govern datasets to support performance across AI, machine learning, and analytics workloads.
+- Collaborate with AI Specialists, Data Engineers, and BI Specialists to improve data usability and document operational best practices.
 
 🩵 Data Engineering Intern | Oct 2025 - May 2026
 
-Maymont Homes, Inc  | Charleston, SC
+Maymont Homes, Inc.  | Charleston, SC
 
-- Assisted in developing data pipelines using Python to extract, transform, and prepare data for business consumption.
-- Supported the creation and execution of SQL queries to analyze leasing, maintenance, and resident data.
+- Developed and maintained Python data pipelines to extract, transform, and prepare operational data for business use.
+- Wrote and optimized SQL queries across maintenance, leasing, and operational datasets to support analysis and reporting.
 - Cleaned, organized, and prepared datasets for data science initiatives, reporting, and analytical use.
-- Collaborated with analysts and engineers to maintain data accuracy, consistency, and reliability across systems.
+- Worked with analysts and engineers to maintain data accuracy, consistency, and reliability across systems.
   
 🩵 Information Technology / Audio Visual Technician | March 2024 - Oct 2025
 
 College of Charleston | Charleston, SC
 
-- Troubleshoot and maintain Epson, Crestron, Dell, and Wolfvision equipment in classroom and conference spaces. 
-- Provide timely technical support by diagnosing and resolving user-reported issues with classroom equipment.
-- Installed new equipment in classroom labs.
-- Reimage Classroom PC’s and adjust BIOS settings for optimal performance 
+- Diagnosed and resolved classroom and conference technology issues across Epson, Crestron, Dell, and Wolfvision systems.
+- Installed, configured, and maintained classroom equipment; reimaged classroom PCs and adjusted BIOS settings.
+
 
 ## Skills
-- 🔹 Java, Python, C/C++, SQL, AWS
-- 🔹 MIPS/MARS, LaTeX, UNIX, Docker
-- 🔹 Microsoft and Google Applications
+- # Languages: Python, SQL, Java, C/C++
+- # Cloud & Data Platforms: Microsoft Fabric, Azure,  AWS, Salesforce
+- # Additional Technology: Active Directory,  Networking, Microsoft 365, Google Workspace
+
 
  📫 Contact: elishiajennings@gmail.com
  
