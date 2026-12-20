@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm ELISHIA JENNINGS
+I'm Elishia Jennings
 
 Junior Data Engineer with experience building and maintaining Python-based data pipelines, writing SQL for operational analytics, and orchestrating
 Microsoft Fabric dataflows and pipelines. Experienced collaborating with data, BI, and AI teams to improve data reliability, usability, and operational
@@ -42,9 +42,9 @@ College of Charleston | Charleston, SC
 
 
 ## Skills
-- # Languages: Python, SQL, Java, C/C++
-- # Cloud & Data Platforms: Microsoft Fabric, Azure,  AWS, Salesforce
-- # Additional Technology: Active Directory,  Networking, Microsoft 365, Google Workspace
+- Languages: Python, SQL, Java, C/C++
+- Cloud & Data Platforms: Microsoft Fabric, Azure,  AWS, Salesforce
+- Additional Technology: Active Directory,  Networking, Microsoft 365, Google Workspace
 
 
  📫 Contact: elishiajennings@gmail.com
